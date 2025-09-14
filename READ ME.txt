@@ -1,0 +1,16 @@
+# Coffee Shop Sales Dashboard
+
+## Project Overview
+This is an Excel-based data analytics project that tracks and analyzes sales data for a coffee shop. It demonstrates skills in data cleaning, analysis, and visualization to provide actionable business insights.
+
+## Features
+- **Data Cleaning:** Ensures accurate and consistent sales records.
+- **Analysis:** Summarizes sales by product, category, and day of the week to identify trends.
+- **Visualization:** Interactive charts and tables showing top-selling items, revenue trends, and customer preferences.
+- **Insights:** Helps identify opportunities to increase revenue, optimize inventory, and plan promotions.
+
+## Tools Used
+- Microsoft Excel (formulas, pivot tables, charts)
+
+## Outcome
+Provides a clear overview of coffee shop sales performance and supports data-driven decision-making.
